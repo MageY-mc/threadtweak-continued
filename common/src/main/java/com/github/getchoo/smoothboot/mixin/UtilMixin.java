@@ -4,7 +4,6 @@ import com.github.getchoo.smoothboot.SmoothBoot;
 import com.github.getchoo.smoothboot.util.LoggingForkJoinWorkerThread;
 import com.mojang.jtracy.TracyClient;
 import net.minecraft.TracingExecutor;
-import net.minecraft.util.Mth;
 import net.minecraft.util.Util;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
@@ -57,8 +56,8 @@ public abstract class UtilMixin {
         SmoothBoot.ensureConfig();
 
         AtomicInteger workerCount = new AtomicInteger(1);
-        int threads = Mth.clamp(
-            tt$select(name, SmoothBoot.config.threadCount.bootstrap, SmoothBoot.config.threadCount.main),
+        int threads = Math.clamp(
+            (long) tt$select(name, SmoothBoot.config.threadCount.bootstrap, SmoothBoot.config.threadCount.main),
             1,
             0x7fff
         );
