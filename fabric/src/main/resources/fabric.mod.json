@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "threadtweak",
+  "version": "${version}",
+  "name": "ThreadTweak (Continued)",
+  "description": "Unofficial community continuation for Minecraft 26.x (Fabric & NeoForge). Improve and tweak Minecraft CPU thread scheduling.",
+  "authors": [
+    "getchoo (Original Author)",
+    "UltimateBoomer (Original Smooth Boot Author)",
+    "fantahund",
+    "Community Continuation Maintainer"
+  ],
+  "contact": {
+    "sources": "https://github.com/getchoo/threadtweak"
+  },
+  "license": "MIT",
+  "icon": "assets/smoothboot/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.github.getchoo.smoothboot.fabric.SmoothBootFabric"
+    ],
+    "modmenu": [
+      "com.github.getchoo.smoothboot.fabric.config.SmoothBootModMenu"
+    ]
+  },
+  "mixins": [
+    "smoothboot.mixins.json",
+    "smoothboot-fabric.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": ">=26.3",
+    "java": ">=25"
+  }
+}

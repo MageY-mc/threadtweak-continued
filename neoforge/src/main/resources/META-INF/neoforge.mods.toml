@@ -1,0 +1,31 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "threadtweak"
+version = "${version}"
+displayName = "ThreadTweak (Continued)"
+authors = "getchoo, UltimateBoomer, fantahund (Original Authors); Community Continuation Maintainer"
+description = '''
+Unofficial community continuation for Minecraft 26.x (Fabric & NeoForge).
+Improve and tweak Minecraft CPU thread scheduling and thread priorities.
+'''
+iconFile = "assets/smoothboot/icon.png"
+
+[[mixins]]
+config = "smoothboot.mixins.json"
+
+[[dependencies.threadtweak]]
+modId = "neoforge"
+type = "required"
+versionRange = "[26.3,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.threadtweak]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.3,)"
+ordering = "NONE"
+side = "BOTH"
